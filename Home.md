@@ -19,3 +19,4 @@ _sets the user name globally, this will appear when any commits are made_
 **git init** in current working folder or **git init [project-name]**  
 _Creates a new local repository_
 
+[...Read More](https://google.com)
